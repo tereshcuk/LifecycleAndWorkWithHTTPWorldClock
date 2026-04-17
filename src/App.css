@@ -1,0 +1,19 @@
+/* src/App.css */
+.app {
+    font-family: Arial, sans-serif;
+}
+
+.world-clock-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.world-clock {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+}
+
+.world-clock button {
+    float: right;
+}
